@@ -1,7 +1,7 @@
 ### Chromium
 [Download](http://pan.baidu.com/s/1gptym)
 
-Only support chromium (Not chrome), only support Linux
+Support chromium and chrome, only support Linux
 
 How to install:
 
