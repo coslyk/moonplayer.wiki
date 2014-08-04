@@ -1,7 +1,7 @@
 ### chromium 扩展
 [网盘下载](http://pan.baidu.com/s/1gptym)
 
-说明：只支持linux系统，只支持chromium浏览器，不支持Chrome
+说明：只支持linux系统，支持chromium和Chrome
 
 安装方法：
 
