@@ -6,9 +6,9 @@ Moon Player ppa源已经建立，可直接添加ppa源下载安装： 软件源 
 ### Linux(Fedora/Opensuse)
 rpm在这里下载：
 
-<http://pan.baidu.com/s/1GKoUJ>
+<https://copr.fedoraproject.org/coprs/mosquito/myrepo/>
 
-（感谢ph.linfan打包）
+（感谢1dot75cm打包）
 
 ### 其他 Linux
 下载源码包，执行
