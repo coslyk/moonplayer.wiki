@@ -11,6 +11,7 @@ How to install:
 
 ### Firefox
 [Download](http://pan.baidu.com/s/1gptym)
+
 Only support Linux
 
 How to install:
