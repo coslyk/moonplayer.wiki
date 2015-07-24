@@ -3,12 +3,12 @@ Moon Player ppa源已经建立，可直接添加ppa源下载安装： 软件源 
 
 也可以直接下载安装包：[下载](http://ppa.launchpad.net/cos-lyk/moonsoft/ubuntu/pool/main/m/moonplayer/)
 
-### Linux(Fedora/Opensuse)
-rpm在这里下载：
+### Linux(Fedora)
+Fedora 添加 [FZUG源](https://github.com/FZUG/repo/wiki/FZUG) 后，使用以下命令安装即可：
 
-<https://copr.fedoraproject.org/coprs/mosquito/myrepo/>
+`dnf install moonplayer`
 
-（感谢1dot75cm打包）
+其他基于 RPM 的发行版未做测试。
 
 ### 其他 Linux
 下载源码包，执行
