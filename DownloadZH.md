@@ -22,12 +22,12 @@ Fedora 添加 [FZUG源](https://github.com/FZUG/repo/wiki/FZUG) 后，使用以�
 
 ### 其他 Linux
 下载源码包，执行
-
-`cd src`
-`qmake-qt4`
-`make`
-`sudo make install`
-
+```
+cd src
+qmake-qt4
+make
+sudo make install
+```
 
 ### Windows
 http://pan.baidu.com/s/1gptym
