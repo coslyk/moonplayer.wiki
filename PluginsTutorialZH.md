@@ -76,7 +76,7 @@ def parse(url, options):
 如果需要从网络下载信息，MoonPlayer提供了一个方便的异步下载函数`moonplayer.get_url`，第一个参数表示要下载的页面的url，第二个是回调函数（后面会讲），第三个是传给回调函数的参数。
 ***
 ```
-else:
+    else:
         result = make_a_result_list_like_this = [
             'first_video', 'http://url_of_first_video',
             'second_video', 'http://url_of_second_video']
