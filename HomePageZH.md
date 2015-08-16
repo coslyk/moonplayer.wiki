@@ -7,7 +7,7 @@ Moon Player 是一个有趣的视频播放器，让您轻松享受观看视频�
 [查看更新日志](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
 插件下载：[爱奇艺、风行、搜狐、56插件](http://forum.ubuntu.org.cn/viewtopic.php?f=74&t=456351)
-[插件编写指南](http://code.google.com/p/moonplayer/wiki/PluginTutorial)
+[插件编写指南](https://github.com/coslyk/moonplayer/wiki/PluginsTutorialZH)
 （插件保存至~/.moonplayer/plugins下即可使用）
 ***
 ### 简单操作，轻松享受
