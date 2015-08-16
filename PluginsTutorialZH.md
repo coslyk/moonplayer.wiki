@@ -1,0 +1,77 @@
+# 插件编写指南
+MoonPlayer通过插件提供视频解析支持，下面简单介绍MoonPlayer插件的编写方法。
+
+### (Python伪代码）
+```
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+
+import moonplayer
+
+hosts = ('www.example.com',)
+
+# Parse video
+def parse(url, options):
+    if options & moonplayer.OPT_QL_SUPER:
+        do_something_for_super_quality()
+    elif options & moonplayer.OPT_QL_HIGH:
+        do_something_for_high_quality()
+    else:
+        do_something_for_normal_quality()
+    if need_to_download_some_information:
+        moonplayer.get_url(url, callback_function, options)
+    else:
+        result = make_a_result_list_like_this = [
+            'first_video', 'http://url_of_first_video',
+            'second_video', 'http://url_of_second_video']
+        if options & moonplayer.OPT_DOWNLOAD:
+            moonplayer.download(result, directory_name)
+        else:
+            moonplayer.play(result)
+    
+def callback_function(page, options):
+    do_some_other_things()
+    result = make_a_result_list_like_this = [
+        'first_video', 'http://url_of_first_video',
+        'second_video', 'http://url_of_second_video']
+    if options & moonplayer.OPT_DOWNLOAD:
+        moonplayer.download(result, directory_name)
+    else:
+        moonplayer.play(result)
+```
+### 下面我们解析下这段代码
+
+```
+import moonplayer
+```
+导入MoonPlayer的API。
+***
+
+```
+hosts = ('www.example.com',)
+```
+这是一个元组(tuple)，定义这个插件可以解析的网站的hosts，例如优酷的hosts是"v.youku.com"。MoonPlayer会根据hosts判断调用哪个插件进行解析。
+***
+
+```
+def parse(url, options):
+```
+插件的入口函数，第一个参数为要解析的视频的url，第二个参数为解析时的选项。
+***
+
+```
+    if options & moonplayer.OPT_QL_SUPER:
+        do_something_for_super_quality()
+    elif options & moonplayer.OPT_QL_HIGH:
+        do_something_for_high_quality()
+    else:
+        do_something_for_normal_quality()
+```
+判断视频的清晰度，OPT_QL_SUPER表示超清，OPT_QL_HIGH表示高清。
+***
+```
+    if need_to_download_some_information:
+        moonplayer.get_url(url, callback_function, options)
+```
+如果需要从网络下载信息，MoonPlayer提供了一个方便的异步下载函数`moonplayer.get_url`，第一个参数表示要下载的页面的url，第二个是回调函数（后面会讲），第三个是传给回调函数的参数。
+***
