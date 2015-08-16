@@ -29,7 +29,7 @@ def parse(url, options):
         else:
             moonplayer.play(result)
     
-def callback_function(page, options):
+def callback_function(content, options):
     do_some_other_things()
     result = make_a_result_list_like_this = [
         'first_video', 'http://url_of_first_video',
@@ -75,3 +75,30 @@ def parse(url, options):
 ```
 如果需要从网络下载信息，MoonPlayer提供了一个方便的异步下载函数`moonplayer.get_url`，第一个参数表示要下载的页面的url，第二个是回调函数（后面会讲），第三个是传给回调函数的参数。
 ***
+```
+else:
+        result = make_a_result_list_like_this = [
+            'first_video', 'http://url_of_first_video',
+            'second_video', 'http://url_of_second_video']
+```
+生成解析结果列表，结果以成对形式出现，视频文件名对应视频真实地址。
+***
+```
+        if options & moonplayer.OPT_DOWNLOAD:
+            moonplayer.download(result, directory_name)
+```
+如果用户要求下载视频，则调用下载视频的API，第一个参数为刚刚生成的结果列表，第二个参数为保存视频的子文件夹（可选参数），例如如果视频是分段的话，就可以把视频放到一个子文件夹里。
+***
+```
+        else:
+            moonplayer.play(result)
+```
+否则，直接在线播放。
+***
+```
+def callback_function(content, data):
+```
+get_url()的回调参数，content为下载的内容，data为get_url()的第三个参数，示例中为options。
+
+### 插件编写完成后
+保存为plugin_xxx.py，放到~/.moonplayer/plugins/下，就可以使用啦。
