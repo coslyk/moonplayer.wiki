@@ -1,9 +1,9 @@
 # Moon Player
 Moon Player 是一个有趣的视频播放器，让您轻松享受观看视频的乐趣。使用mplayer作为播放内核，可几乎播放所有视频格式。
 ***
-最新版（v0.39）[下载](https://github.com/coslyk/moonplayer/wiki/DownloadZH)
+最新版（v0.40）[下载](https://github.com/coslyk/moonplayer/wiki/DownloadZH)
 [浏览器扩展](https://github.com/coslyk/moonplayer/wiki/BroswerExtensionZH)
-最后更新： 2015.08.15
+最后更新： 2015.08.21
 [查看更新日志](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
 插件下载：[爱奇艺、风行、搜狐、56插件](http://forum.ubuntu.org.cn/viewtopic.php?f=74&t=456351)
