@@ -24,7 +24,7 @@ Fedora 添加 [FZUG源](https://github.com/FZUG/repo/wiki/FZUG) 后，使用以�
 下载源码包，执行
 ```
 cd src
-qmake-qt4
+qmake-qt5
 make
 sudo make install
 ```
