@@ -21,7 +21,7 @@ Fedora 添加 [FZUG源](https://github.com/FZUG/repo/wiki/FZUG) 后，使用以�
 （感谢1dot75cm提供）
 
 ### 其他 Linux
-下载源码包，执行
+请自行编译。下载源码包，执行
 ```
 cd src
 qmake-qt5
@@ -31,3 +31,6 @@ sudo make install
 
 ### Windows
 http://pan.baidu.com/s/1gptym
+
+### Windows XP
+参见 https://github.com/coslyk/moonplayer/issues/12
