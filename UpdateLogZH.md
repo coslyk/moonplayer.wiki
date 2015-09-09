@@ -1,5 +1,10 @@
 # 更新日志
 
+### version 0.43 (2015.09.09)
+1. 初步支持A站弹幕
+1. 修复使用新的界面后，进度条不容易拖动的问题
+1. 支持把ffmpeg安装到/usr/share/moonplayer/下 [(issue 16)](https://github.com/coslyk/moonplayer/issues/16)
+
 ### version 0.42 (2015.08.29)
 1. 初步支持B站弹幕
 
