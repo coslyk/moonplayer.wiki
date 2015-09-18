@@ -27,7 +27,7 @@ def parse(url, options):
         if options & moonplayer.OPT_DOWNLOAD:
             moonplayer.download(result, directory_name)
         else:
-            moonplayer.play(result)
+            moonplayer.play(result, danmaku_url)
     
 def callback_function(content, options):
     do_some_other_things()
@@ -37,7 +37,7 @@ def callback_function(content, options):
     if options & moonplayer.OPT_DOWNLOAD:
         moonplayer.download(result, directory_name)
     else:
-        moonplayer.play(result)
+        moonplayer.play(result, danmaku_url)
 ```
 ### 下面我们解析下这段代码
 
@@ -91,9 +91,11 @@ def parse(url, options):
 ***
 ```
         else:
-            moonplayer.play(result)
+            moonplayer.play(result, danmaku_url)
 ```
 否则，直接在线播放。
+
+danmaku_url为可选参数，表示弹幕文件的地址。MoonPlayer使用 [danmaku2ass](https://github.com/m13253/danmaku2ass) 提供弹幕支持，请到 [danmaku2ass](https://github.com/m13253/danmaku2ass) 主页查看支持哪些网站的弹幕。
 ***
 ```
 def callback_function(content, data):
