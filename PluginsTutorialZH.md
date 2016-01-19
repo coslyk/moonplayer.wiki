@@ -12,7 +12,9 @@ hosts = ('www.example.com',)
 
 # Parse video
 def parse(url, options):
-    if options & moonplayer.OPT_QL_SUPER:
+    if options & moonplayer.OPT_QL_1080P:
+        do_something_for_1080p_quality()
+    elif options & moonplayer.OPT_QL_SUPER:
         do_something_for_super_quality()
     elif options & moonplayer.OPT_QL_HIGH:
         do_something_for_high_quality()
@@ -60,14 +62,16 @@ def parse(url, options):
 ***
 
 ```
-    if options & moonplayer.OPT_QL_SUPER:
+    if options & moonplayer.OPT_QL_1080P:
+        do_something_for_1080p_quality()
+    elif options & moonplayer.OPT_QL_SUPER:
         do_something_for_super_quality()
     elif options & moonplayer.OPT_QL_HIGH:
         do_something_for_high_quality()
     else:
         do_something_for_normal_quality()
 ```
-判断视频的清晰度，OPT_QL_SUPER表示超清，OPT_QL_HIGH表示高清。
+判断视频的清晰度，OPT_QL_1080P表示1080p视频，OPT_QL_SUPER表示超清，OPT_QL_HIGH表示高清。
 ***
 ```
     if need_to_download_some_information:
