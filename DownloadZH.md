@@ -5,11 +5,33 @@ Moon Player ppa源已经建立，可直接添加ppa源下载安装： 软件源 
 
 ### Linux(Debian)
 可以借用ubuntu的ppa软件源，方法如下：
+
+（方法一）
 ```
 sudo apt-get install software-properties-common
 sudo add-apt-repository ppa:cos-lyk/moonsoft
 ```
 打开新立得软件包管理器，选择“软件库”，把ppa源的发行版本改为"trusty"，刷新软件列表，搜索安装moonplayer即可。
+
+（方法二）
+
+在/etc/apt/sources.list.d/文件夹中创建一个后缀为list的文件（如moonplayer.list），内容为：
+```
+deb http://ppa.launchpad.net/cos-lyk/moonsoft/ubuntu trusty main
+```
+更新系统：
+```
+sudo apt-get update
+
+W: GPG error: deb http://ppa.launchpad.net trusty Release: 
+The following signatures couldn't be verified  
+because the public key is not available: NO_PUBKEY XXXXXXXXXXXXXXXX
+```
+添加密钥，其中XXXXXXXXXXXXXXXX为NO_PUBKEY后面的那串东西
+```
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys XXXXXXXXXXXXXXXX
+```
+再次更新系统即可。
 
 ### Linux(Fedora)
 Fedora 添加 [FZUG源](https://github.com/FZUG/repo/wiki/FZUG) 后，使用以下命令安装即可：
@@ -31,6 +53,3 @@ sudo make install
 
 ### Windows
 http://pan.baidu.com/s/1gptym
-
-### Windows XP
-参见 https://github.com/coslyk/moonplayer/issues/12
