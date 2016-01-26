@@ -10,3 +10,6 @@
 
 ### Linux下，无法用fcitx输入法输入中文？
 输入法的问题。解决方法，以Ubuntu/Debian为例：添加fcitx的官方ppa源，把fcitx升级到最新版本，检查下libfcitx-qt5-1（或fcitx-libs-qt5）是否安装。
+
+### MoonPlayer下调音量会影响系统的全局音量？
+设置-音频，勾选“使用软件混音”即可。
