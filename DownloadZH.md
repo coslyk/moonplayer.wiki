@@ -3,7 +3,7 @@
 
 Moon Player ppa源已经建立，可直接添加ppa源下载安装： 软件源 - 其他软件 - 添加 - 输入ppa:cos-lyk/moonsoft确认，搜索moonplayer安装就可以了。
 
-也可以直接下载安装包：[下载](http://ppa.launchpad.net/cos-lyk/moonsoft/ubuntu/pool/main/m/moonplayer/
+也可以直接下载安装包：[下载](http://ppa.launchpad.net/cos-lyk/moonsoft/ubuntu/pool/main/m/moonplayer/)
 
 ### Linux(Debian)
 （注意：如果之前通过pip安装了you-get，请先卸载之，否则会与通过apt安装的you-get冲突）
