@@ -1,5 +1,9 @@
 # 更新日志
 
+### version 0.62 (2015.06.09)
+1. 使用ffmpeg剪切视频，替换mencoder，更好地支持无损剪切
+1. 不再支持mplayer2后端（mplayer2已停止开发，请使用mplayer）
+
 ### version 0.61 (2015.06.01)
 1. 适配高分屏
 
