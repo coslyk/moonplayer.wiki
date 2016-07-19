@@ -1,3 +1,8 @@
+### OS X (macOS)
+详见https://github.com/coslyk/moonplayer/wiki/MacEdition
+
+目前为预览版，还在开发中，仅供测试。
+
 ### Linux(Ubuntu)
 （注意：如果之前通过pip安装了you-get，请先卸载之，否则会与通过apt安装的you-get冲突）
 
