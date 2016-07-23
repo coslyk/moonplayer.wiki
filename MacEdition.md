@@ -3,7 +3,7 @@
 
 计划：
 
-1. 用libvlc替换QtMultimedia作为后端，实现全格式支持
+1. ~~用libvlc替换QtMultimedia作为后端，实现全格式支持~~（已完成）
 1. 实现you-get支持
 1. 实现danmaku2ass弹幕支持
 
