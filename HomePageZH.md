@@ -8,13 +8,10 @@ Moon Player 是一个有趣的视频播放器，让您轻松享受观看视频�
 
 插件下载：[MoonPlayer插件页](https://github.com/coslyk/moonplayer-plugins)
 （插件保存至~/.moonplayer/plugins下即可使用）
-[插件编写指南](https://github.com/coslyk/moonplayer/wiki/PluginsTutorialZH)
+[插件编写指南](https://github.com/coslyk/moonplayer-plugins/wiki/PluginsTutorialZH)
 
 ***
-微信扫码有惊喜！
-
-![](https://raw.githubusercontent.com/coslyk/moonplayer/master/qrcode.png)
-
+[如何贡献](https://github.com/coslyk/moonplayer/wiki/Contribute)
 ***
 ### 简单操作，轻松享受
 Moon Player 操作简单，界面美观，让您轻松上手！
