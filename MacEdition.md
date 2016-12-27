@@ -4,9 +4,11 @@
 计划：
 
 1. ~~用libvlc替换QtMultimedia作为后端，实现全格式支持~~（已完成）
-1. 实现you-get支持
+1. ~~实现you-get支持~~（已完成）
 1. 实现danmaku2ass弹幕支持
 
 下载：http://pan.baidu.com/s/1gptym
+
+安装方法：将MoonPlayer.app拖到“应用程序”文件夹即可。
 
 ![](https://github.com/coslyk/moonplayer/blob/master/src/screenshot_mac.png?raw=true)
