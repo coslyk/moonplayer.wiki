@@ -1,5 +1,9 @@
 # 更新日志
 
+### version 0.69 (2017.01.06)
+1. 修复无法通过Chrome扩展打开微博和Youtube视频的问题
+1. 可以保存特定网站的视频质量设置
+
 ### version 0.68 (2016.12.25)
 1. 修复有时无法使用 Nvidia VDPAU 硬件解码的问题
 1. 移除VAAPI硬件解码支持（因为mplayer-vaapi已停止开发；请使用libvdpau-va-gl代替）
