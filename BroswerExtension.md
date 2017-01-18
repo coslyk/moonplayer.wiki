@@ -11,15 +11,7 @@ How to install:
 2. run install_plugin.sh to add MoonPlayer to chromium's white-list
 
 ### Firefox
-[Download](http://pan.baidu.com/s/1gptym)
-
-Only support Linux
-
-How to install:
-
-1. Drag .xpi file to firefox
-
-2. Enjoy it!
+You can use "[open with](https://addons.mozilla.org/en-US/firefox/addon/open-with/)" extension and add MoonPlayer to the right-click menu.
 
 ***
 
@@ -35,8 +27,4 @@ How to install:
 1. 执行install_plugin.sh，这个脚本会将MoonPlayer添加到chromium的外部程序白名单中
 
 ### Firefox 扩展
-[网盘下载](http://pan.baidu.com/s/1gptym)
-
-说明：只支持linux系统
-
-安装方法：将firefox-extension-linux.xpi拖入firefox界面即可。
+可使用“[open with](https://addons.mozilla.org/zh-CN/firefox/addon/open-with/)”扩展程序把MoonPlayer添加到右键菜单。
