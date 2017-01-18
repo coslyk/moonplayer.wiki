@@ -2,7 +2,7 @@
 Moon Player 是一个有趣的视频播放器，让您轻松享受观看视频的乐趣。使用mplayer作为播放内核，可几乎播放所有视频格式。
 ***
 最新版（v0.70）[下载](https://github.com/coslyk/moonplayer/wiki/DownloadZH)
-[浏览器扩展](https://github.com/coslyk/moonplayer/wiki/BroswerExtensionZH)
+[浏览器扩展](https://github.com/coslyk/moonplayer/wiki/BroswerExtension)
 最后更新： 2017.01.18
 [查看更新日志](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
