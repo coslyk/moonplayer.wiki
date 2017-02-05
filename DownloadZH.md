@@ -3,10 +3,10 @@
 
 目前为预览版，还在开发中，仅供测试。
 
-### Linux(Ubuntu)
+### Linux(Ubuntu, LinuxMint)
 （注意：如果之前通过pip安装了you-get，请先卸载之，否则会与通过apt安装的you-get冲突）
 
-注：只提供最新Ubuntu LTS版本（目前为Ubuntu 16.04）的更新。
+注：只提供最新LTS版本（目前为Ubuntu 16.04 & LinuxMint 18系列）的更新。
 
 Moon Player ppa源已经建立，可直接添加ppa源下载安装： 软件源 - 其他软件 - 添加 - 输入ppa:cos-lyk/moonsoft确认，搜索moonplayer安装就可以了。
 
