@@ -32,3 +32,17 @@ You can use "[open with](https://addons.mozilla.org/en-US/firefox/addon/open-wit
 
 ### Firefox 扩展
 可使用“[open with](https://addons.mozilla.org/zh-CN/firefox/addon/open-with/)”扩展程序把MoonPlayer添加到右键菜单。
+
+### Safari 扩展
+[网盘下载](http://pan.baidu.com/s/1gptym)
+
+安装方法：
+
+1. 勾选 Safari偏好设置 - 高级 - 在菜单中显示“开发”菜单
+1. 开发 - 显示扩展创建器
+1. “＋” - 添加扩展，选择moon player_helper.safariextension
+1. 点“安装”
+
+每次重启safari后，需要重复步骤4.
+
+至于为什么要搞得那么麻烦。。。因为不想买Apple一年688软妹币的开发者账号啊！！！如果谁有开发者账号能帮忙签名的话，是在感激不尽～
