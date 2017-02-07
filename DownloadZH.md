@@ -61,6 +61,3 @@ qmake-qt5
 make
 sudo make install
 ```
-
-### Windows
-http://pan.baidu.com/s/1gptym
