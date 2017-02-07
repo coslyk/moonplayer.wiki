@@ -29,7 +29,6 @@
 
 ### version 0.68 (2016.12.25)
 1. 修复有时无法使用 Nvidia VDPAU 硬件解码的问题
-1. 移除VAAPI硬件解码支持（因为mplayer-vaapi已停止开发；请使用libvdpau-va-gl代替）
 
 ### version 0.67 (2016.12.23)
 1. 优化了视频清晰度选择功能
