@@ -16,22 +16,22 @@ Moon Player 是一个有趣的播放器，让您轻松享受观看视频的乐�
 ### 简单操作，轻松享受
 Moon Player 操作简单，界面美观，让您轻松上手！
 
-![](https://github.com/coslyk/moonplayer/raw/master/src/screenshot.png?raw=true)
+![](https://github.com/coslyk/moonplayer/raw/master/screenshots/screenshot.png?raw=true)
 
 ### 海量资源，一点即播
 苦于安装多种视频客户端？苦于Linux下没有合适的网络视频播放器？不想忍受蛋疼的flash？Moon Player解决您的问题！ 支持优酷、土豆、新浪视频等，双击在线播放，还能下载视频哦！
 
-![](https://github.com/coslyk/moonplayer/raw/master/src/screenshot1.png?raw=true)
+![](https://github.com/coslyk/moonplayer/raw/master/screenshots/screenshot1.png?raw=true)
 
 ### 影视资源，想看就看
 支持影视资源浏览，轻松播放您想看的电影资源！
 
-![](https://github.com/coslyk/moonplayer/raw/master/src/screenshot2.png?raw=true)
+![](https://github.com/coslyk/moonplayer/raw/master/screenshots/screenshot2.png?raw=true)
 
 ### 支持弹幕
 目前已支持A站和B站弹幕！
 
-![](https://github.com/coslyk/moonplayer/raw/master/src/screenshot3.png?raw=true)
+![](https://github.com/coslyk/moonplayer/raw/master/screenshots/screenshot3.png?raw=true)
 
 ***
 ###使用到的开源项目
