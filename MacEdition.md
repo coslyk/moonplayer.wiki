@@ -21,7 +21,3 @@
 `
 brew install python3
 `
-
-预览图：
-
-![](https://github.com/coslyk/moonplayer/blob/master/src/screenshot_mac.png?raw=true)
