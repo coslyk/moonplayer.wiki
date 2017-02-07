@@ -1,12 +1,13 @@
 ### MoonPlayer Mac预览版
-移植工作还在进行中，目前还不支持you-get、弹幕以及很多的视频格式，所以仅供测试用。
+移植工作还在进行中，可能还不稳定，仅供测试用。
 
 计划：
 
 1. ~~用libmpv替换QtMultimedia作为后端，实现全格式支持~~（已完成）
 1. ~~实现you-get支持~~（已完成）
 1. ~~实现danmaku2ass弹幕支持~~（已完成）
-1. 实现视频切割、分段视频自动合并功能
+1. ~~实现视频切割、分段视频自动合并功能~~（已完成）
+1. 继续优化程序稳定性
 
 下载：http://pan.baidu.com/s/1gptym
 
@@ -20,5 +21,7 @@
 `
 brew install python3
 `
+
+预览图：
 
 ![](https://github.com/coslyk/moonplayer/blob/master/src/screenshot_mac.png?raw=true)
