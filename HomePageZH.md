@@ -11,6 +11,10 @@ Moon Player 是一个有趣的播放器，让您轻松享受观看视频的乐�
 [插件编写指南](https://github.com/coslyk/moonplayer-plugins/wiki/PluginsTutorialZH)
 
 ***
+Notice:
+
+(2017.06.23) 优酷无法播放的问题已经修复，macOS用户请更新至最新版本，然后菜单中选“工具－更新you-get”。
+***
 [如何贡献](https://github.com/coslyk/moonplayer/wiki/Contribute)
 ***
 ### 简单操作，轻松享受
