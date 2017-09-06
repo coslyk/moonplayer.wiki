@@ -1,5 +1,10 @@
 # 更新日志
 
+### version 1.1.7 (2017.09.06)
+1. 视频输出增加“复制”模式
+1. 修复：某些Linux下无法下载和更新you-get [#51](https://github.com/coslyk/moonplayer/issues/51)
+1. Linux下调用内建终端模拟器，解决wayland的适配问题
+
 ### version 1.1.5 (2017.08.27)
 1. 修复：无法用浏览器扩展或命令行打开https链接 [#49](https://github.com/coslyk/moonplayer/issues/49)
 
