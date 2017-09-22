@@ -1,5 +1,13 @@
 # 更新日志
 
+### version 1.2 (2017.09.22)
+1. 增加Youtube插件
+1. 支持Socks5代理
+1. 支持在线播放时使用http代理
+1. 自动设置缓存大小
+1. 鼠标移至视频条目时，显示完整视频名 [#53](https://github.com/coslyk/moonplayer/issues/53)
+1. 可以拖拽窗口角落调整窗口大小
+
 ### version 1.1.7 (2017.09.06)
 1. 视频输出增加“复制”模式
 1. 修复：某些Linux下无法下载和更新you-get [#51](https://github.com/coslyk/moonplayer/issues/51)
