@@ -1,5 +1,5 @@
-### Sponsor
-MoonPlayer is free, and will be free forever. But if you are willing, you can sponsor me!
+### Donate
+MoonPlayer is free, and will be free forever. But if you are willing, you can make a donation!
 
 PayPal: cos.lyk@gmail.com
 
