@@ -40,8 +40,16 @@ sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys XXXXXXXXXXXXXXXX
 ```
 再次更新系统即可。
 
+### Linux(ArchLinux，Manjaro，ArchBang)
+ArchLinux及[其他基于ArchLinux的发行版](https://wiki.archlinux.org/index.php/Arch-based_distributions_(%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87))如Manjaro，ArchBang等，参看[Arch Linux 中文社区仓库 / 镜像加速源](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror/)页面添加中文社区仓库，执行以下命令即可安装：
+
+`pacman -S moonplayers`
+
+（感谢社区志愿者维护）
+
+
 ### Linux(Fedora)
-Fedora 添加 [FZUG源](https://github.com/FZUG/repo/wiki/FZUG) 后，使用以下命令安装即可：
+Fedora 添加 [FZUG源](https://github.com/FZUG/repo/wiki/添加-FZUG-源) 后，使用以下命令安装即可：
 
 `dnf install moonplayer`
 
