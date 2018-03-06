@@ -1,5 +1,9 @@
 # 更新日志
 
+### version 1.6 (2018.03.06)
+1. 可同时自动更新you-get和ykdl
+1. 更新优酷插件，修复[#62](https://github.com/coslyk/moonplayer/issues/62)
+
 ### version 1.5 (2018.01.30)
 1. 增加ykdl作为默认视频解析程序
 
