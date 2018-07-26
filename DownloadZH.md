@@ -1,7 +1,16 @@
-### OS X (macOS)
+# macOS
 详见https://github.com/coslyk/moonplayer/wiki/MacEdition
 
 目前为预览版，还在开发中，仅供测试。
+
+# Linux
+现提供AppImage可执行文件：
+
+http://pan.baidu.com/s/1gptym
+
+下载后右键-属性-权限-勾选“可执行”即可使用。
+
+如果想使用传统的软件包模式安装，请往下看：
 
 ### Linux(Ubuntu, LinuxMint)
 
