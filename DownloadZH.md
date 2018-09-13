@@ -33,7 +33,7 @@ sudo add-apt-repository ppa:cos-lyk/moonsoft
 
 在/etc/apt/sources.list.d/文件夹中创建一个后缀为list的文件（如moonplayer.list），内容为：
 ```
-deb http://ppa.launchpad.net/cos-lyk/moonsoft/ubuntu xenial main
+deb http://ppa.launchpad.net/cos-lyk/moonsoft/ubuntu bionic main
 ```
 更新系统：
 ```
