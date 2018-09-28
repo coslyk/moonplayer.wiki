@@ -1,7 +1,7 @@
 ### Donate
 MoonPlayer is free, and will be free forever. But if you are willing, you can make a donation!
 
-PayPal: cos.lyk@gmail.com
+PayPal: [Click me](https://www.paypal.me/YikunLiu)
 
 Alipay: cos.lyk@qq.com
 
@@ -20,7 +20,7 @@ MoonPlayer是免费软件，也将一直开源、免费，但它的开发需要�
 
 支付宝账号：cos.lyk@qq.com
 
-PayPal: cos.lyk@gmail.com
+PayPal: [Click me](https://www.paypal.me/YikunLiu)
 
 ### 如果您是程序员
 您可以为MoonPlayer编写插件，让它变得更加强大！借助MoonPlayer，制作属于自己的视频客户端从未如此容易。
