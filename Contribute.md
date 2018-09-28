@@ -5,6 +5,9 @@ PayPal: cos.lyk@gmail.com
 
 Alipay: cos.lyk@qq.com
 
+<img src="https://github.com/coslyk/moonplayer/raw/master/src/qrcodes/alipay.png" height=200 width=150 />
+<img src="https://github.com/coslyk/moonplayer/raw/master/src/qrcodes/wechatpay.png" height=200 width=150 />
+
 ### If you are programmer
 You can write plugins for MoonPlayer to make it more powerful!
 
