@@ -6,7 +6,7 @@ Moon Player 是一个有趣的播放器，让您轻松享受观看视频的乐�
 
 最后更新：2018.10.06
 
- * [浏览器扩展](https://github.com/coslyk/moonplayer/wiki/BroswerExtension)
+ * [浏览器扩展](https://github.com/coslyk/moonplayer/wiki/BroswerExtensionZH)
  * [海外视频解锁](https://github.com/coslyk/moonplayer/wiki/海外视频解锁)
  * [查看更新日志](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
