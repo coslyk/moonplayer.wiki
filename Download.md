@@ -69,7 +69,7 @@ Use [FZUG Repo](https://github.com/FZUG/repo/wiki/添加-FZUG-源) to install:
 ### Other Linux
 Please compile it yourself.
 
-Following packages are essential to compile MoonPlayer: (The package name may differ among distributions, please google it yourself)
+Following packages are essential for compiling MoonPlayer: (The package name may differ among distributions, please google it yourself)
 ```
 qtbase5-dev
 qtbase5-private-dev
