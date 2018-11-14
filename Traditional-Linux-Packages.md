@@ -1,10 +1,10 @@
 MoonPlayer can be installed in traditional, distribution-specific way too, if you like.
 
- * [Ubuntu, LinuxMint](https://github.com/coslyk/moonplayer/wiki/Download#linuxubuntu-linuxmint)
- * [Debian](https://github.com/coslyk/moonplayer/wiki/Download#linuxdebian)
- * [ArchLinux, Manjaro](https://github.com/coslyk/moonplayer/wiki/Download#linuxarchlinuxmanjaro)
- * [Fedora](https://github.com/coslyk/moonplayer/wiki/Download#linuxfedora)
- * [Other Linux](https://github.com/coslyk/moonplayer/wiki/Download#other-linux)
+ * [Ubuntu, LinuxMint](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxubuntu-linuxmint)
+ * [Debian](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxdebian)
+ * [ArchLinux, Manjaro](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxarchlinuxmanjaro)
+ * [Fedora](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxfedora)
+ * [Other Linux](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#other-linux)
 
 ### Linux(Ubuntu, LinuxMint)
 
