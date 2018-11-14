@@ -3,7 +3,6 @@ MoonPlayer can be installed in traditional, distribution-specific way too, if yo
  * [Ubuntu, LinuxMint](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxubuntu-linuxmint)
  * [Debian](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxdebian)
  * [ArchLinux, Manjaro](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxarchlinuxmanjaro)
- * [Fedora](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxfedora)
  * [Other Linux](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#other-linux)
 
 ### Linux(Ubuntu, LinuxMint)
@@ -50,14 +49,6 @@ ArchLinux and other Arch-based systems like Manjaro can use [ArchLinux CN Repo](
 
 (Thanks volunteers for maintaining)
 
-
-### Linux(Fedora)
-Use [FZUG Repo](https://github.com/FZUG/repo/wiki/添加-FZUG-源) to install:
-
-`dnf install moonplayer`
-
-
-(Thanks 1dot75cm for maintaining)
 
 ### Other Linux
 Please compile it yourself.
