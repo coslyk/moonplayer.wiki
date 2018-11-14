@@ -1,3 +1,4 @@
+[中文页面](https://github.com/coslyk/moonplayer/wiki/DownloadZH)
 # macOS
 Download: https://github.com/coslyk/moonplayer/releases
 
