@@ -9,12 +9,9 @@ Open it and drag MoonPlayer.app to the "Application" folder.
 # Linux
 ### Using Flatpak to install (Recommended)
 
-Download: https://github.com/coslyk/moonplayer/releases
+<a href='https://flathub.org/apps/details/com.github.coslyk.MoonPlayer'><img height='100' alt='Download on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.png'/></a>
 
-How to install:
-1. [Setup Flatpak](https://flatpak.org/setup/)
-1. Install .flatpak package (Command line: `flatpak install *.flatpak`)
-1. Enjoy!
+(Before installation please [setup Flatpak](https://flatpak.org/setup/) first)
 
 ### Linux AppImage
 
