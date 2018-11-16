@@ -8,12 +8,10 @@
 # Linux
 ### 使用Flatpak安装（建议）
 
-下载：http://pan.baidu.com/s/1gptym
+<a href='https://flathub.org/apps/details/com.github.coslyk.MoonPlayer'><img height='100' alt='Download on Flathub' src='https://flathub.org/assets/badges/flathub-badge-en.png'/></a>
 
-如何安装：
-1. [安装Flatpak](https://flatpak.org/setup/)
-1. 安装 .flatpak 包（若系统支持可直接双击.flatpak，或者用命令行：`flatpak install *.flatpak`）
-1. 尽情享受吧！
+（安装前，请先[检查Flatpak是否已安装](https://flatpak.org/setup/)）
+
 
 ### 使用AppImage
 
