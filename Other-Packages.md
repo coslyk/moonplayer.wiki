@@ -1,15 +1,8 @@
-MoonPlayer can be installed in traditional, distribution-specific way too, if you like.
+MoonPlayer can be installed in other distribution-specific way too, if you like.
 
- * [Ubuntu, LinuxMint](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxubuntu-linuxmint)
- * [Debian](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxdebian)
- * [ArchLinux, Manjaro](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#linuxarchlinuxmanjaro)
- * [Other Linux](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages#other-linux)
-
-### Linux(Ubuntu, LinuxMint)
-
-You can use the PPA: Add `ppa:cos-lyk/moonsoft` to the sources, then search `moonplayer` in the package manager and install it.
-
-Or you can download the package directly: [Download](http://ppa.launchpad.net/cos-lyk/moonsoft/ubuntu/pool/main/m/moonplayer/)
+ * [Debian](https://github.com/coslyk/moonplayer/wiki/Other-Packages#linuxdebian)
+ * [ArchLinux, Manjaro](https://github.com/coslyk/moonplayer/wiki/Other-Packages#linuxarchlinuxmanjaro)
+ * [Other Linux](https://github.com/coslyk/moonplayer/wiki/Other-Packages#other-linux)
 
 ### Linux(Debian)
 
@@ -67,7 +60,7 @@ libqtermwidget5-0-dev
 Download the source code, then run:
 ```
 cd src
-qmake-qt5
+qmake-qt5 PREFIX=/usr
 make
 sudo make install
 ```
