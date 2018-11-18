@@ -35,4 +35,4 @@ Right-click it, set it "executable" in the properties, then double-click it to r
 ![](https://discourse-cdn-sjc2.com/standard10/uploads/appimage/optimized/1X/a4889c5cb8711d6845b58135080787d2f370af35_1_500x500.gif)
 
 ### Other ways
-If you like to install MoonPlayer in other ways AUR or compile it yourself, please [see here](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages).
+If you like to install MoonPlayer in other ways AUR or compile it yourself, please [see here](https://github.com/coslyk/moonplayer/wiki/Other-Packages).
