@@ -12,6 +12,18 @@
 
 （安装前，请先[检查Flatpak是否已安装](https://flatpak.org/setup/)）
 
+### 使用PPA安装（适用于Ubuntu和LinuxMint）
+Ubuntu:
+1. 打开“软件和更新”
+1. 转到“其他软件”并选择“添加”
+1. 输入 `ppa:cos-lyk/moonsoft` 回车
+1. 现在你可以在软件中心搜索“moonplayer”并安装了
+
+LinuxMint:
+1. 打开“软件源”
+1. 转到“PPA”并选择“添加”
+1. 输入 `ppa:cos-lyk/moonsoft` 回车
+1. 现在你可以在软件管理器搜索“moonplayer”并安装了
 
 ### 使用AppImage
 
@@ -21,5 +33,5 @@ http://pan.baidu.com/s/1gptym
 
 ![](https://discourse-cdn-sjc2.com/standard10/uploads/appimage/optimized/1X/a4889c5cb8711d6845b58135080787d2f370af35_1_500x500.gif)
 
-### 使用传统方式安装
-如果你想使用传统方式安装MoonPlayer, 例如PPA或AUR, 请[点这里](https://github.com/coslyk/moonplayer/wiki/Traditional-Linux-Packages).
+### 使用其他方式安装
+如果你想使用其他方式安装MoonPlayer, 例如AUR, 或自行编译，请[点这里](https://github.com/coslyk/moonplayer/wiki/Other-Packages).
