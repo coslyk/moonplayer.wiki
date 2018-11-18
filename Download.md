@@ -17,13 +17,13 @@ Open it and drag MoonPlayer.app to the "Application" folder.
 Ubuntu:
 1. Open “Software & Updates”
 1. Head over to "Other Software" tab and click on Add button.
-1. Type `ppa:cos-lyk:moonsoft` and press enter, refresh.
+1. Type `ppa:cos-lyk/moonsoft` and press enter, refresh.
 1. Now you can search "moonplayer" in the Software Center and install it.
 
 LinuxMint:
 1. Open “Software Sources”
 1. Head over to "PPA" tab and click on Add button.
-1. Type `ppa:cos-lyk:moonsoft` and press enter.
+1. Type `ppa:cos-lyk/moonsoft` and press enter.
 1. Now you can search "moonplayer" in the Software Manager and install it.
 
 ### Linux AppImage
