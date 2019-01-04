@@ -50,6 +50,7 @@ Following packages are essential for compiling MoonPlayer: (The package name may
 ```
 qtbase5-dev
 qtbase5-private-dev
+libqt5webkit5-dev
 libqt5x11extras5-dev
 python2.7-dev
 pkg-config
