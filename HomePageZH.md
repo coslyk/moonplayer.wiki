@@ -1,5 +1,5 @@
-# Moon Player
-Moon Player 是一个有趣的播放器，让您轻松享受观看视频的乐趣。配合浏览器扩展，可以轻松在线观看或下载来自Youtube、B站、优酷等诸多网站的视频。
+# MoonPlayer
+MoonPlayer 是一个有趣的播放器，让您轻松享受观看视频的乐趣。配合浏览器扩展，可以轻松在线观看或下载来自Youtube、B站、优酷等诸多网站的视频。
 
 ***
 最新版（v2.5）[下载](https://github.com/coslyk/moonplayer/wiki/DownloadZH)
@@ -10,8 +10,8 @@ Moon Player 是一个有趣的播放器，让您轻松享受观看视频的乐�
  * [海外视频解锁](https://github.com/coslyk/moonplayer/wiki/海外视频解锁)
  * [查看更新日志](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
-插件下载：[MoonPlayer插件页](https://github.com/coslyk/moonplayer-plugins)
-（插件保存至~/.moonplayer/plugins下即可使用）
+插件：[MoonPlayer插件页](https://github.com/coslyk/moonplayer-plugins)
+（MoonPlayer右键菜单中选择“更新解析程序”，即可自动下载安装插件）
 [插件编写指南](https://github.com/coslyk/moonplayer-plugins/wiki/PluginsTutorialZH)
 
 ***
