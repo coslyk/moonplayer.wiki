@@ -1,5 +1,5 @@
 # macOS
-下载：http://pan.baidu.com/s/1gptym
+下载：https://github.com/coslyk/moonplayer/releases
 
 安装方法：
 
@@ -27,7 +27,7 @@ LinuxMint:
 
 ### 使用AppImage
 
-http://pan.baidu.com/s/1gptym
+https://github.com/coslyk/moonplayer/releases
 
 下载后右键-属性-权限-勾选“可执行”即可使用。
 
