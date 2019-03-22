@@ -18,19 +18,21 @@ Following packages are essential for compiling MoonPlayer: (The package name may
 ```
 qtbase5-dev
 qtbase5-private-dev
-qtwebengine5-dev
-libqt5websockets5-dev
 libqt5x11extras5-dev
-python2.7-dev
+python3-dev
 pkg-config
 libmpv-dev
-libqtermwidget5-0-dev
+```
+If `ENABLE_WEBENGINE=yes` is set (default: yes), the following packages are also needed:
+```
+qtwebengine5-dev
+libqt5websockets5-dev
 ```
 
 Download the source code, then run:
 ```
 cd src
-qmake-qt5 PREFIX=/usr
+qmake PREFIX=/usr
 make
 sudo make install
 ```
