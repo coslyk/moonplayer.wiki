@@ -30,17 +30,17 @@ MoonPlayer 是一个有趣的播放器，让您轻松享受观看视频的乐趣
 ### 简单操作，轻松享受
 Moon Player 操作简单，界面美观，让您轻松上手！
 
-![](https://github.com/coslyk/moonplayer/raw/master/screenshots/screenshot.png?raw=true)
+![](https://github.com/coslyk/moonplayer/blob/screenshot/screenshot.png?raw=true)
 
 ### 影视资源，想看就看
 支持影视资源浏览，轻松播放您想看的电影资源！
 
-![](https://github.com/coslyk/moonplayer/raw/master/screenshots/screenshot2.png?raw=true)
+![](https://github.com/coslyk/moonplayer/blob/screenshot/screenshot2.png?raw=true)
 
 ### 支持弹幕
 目前已支持A站和B站弹幕！
 
-![](https://github.com/coslyk/moonplayer/raw/master/screenshots/screenshot3.png?raw=true)
+![](https://github.com/coslyk/moonplayer/blob/screenshot/screenshot3.png?raw=true)
 
 ***
 ### 使用到的开源项目
