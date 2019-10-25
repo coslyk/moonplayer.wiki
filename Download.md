@@ -13,6 +13,12 @@ Open it and drag MoonPlayer.app to the "Application" folder.
 
 (Before installation please [setup Flatpak](https://flatpak.org/setup/) first)
 
+### Debian packages (Recommended for Debian, Deepin & Other Debian-based distributions)
+You can obtain .deb packages here: https://github.com/coslyk/moonplayer/releases
+
+Note that you should choose the right version, e.g. "stretch" for Debian 9 or Deepin 15 and "buster" for Debian 10.
+
+
 ### Using PPA to install (Recommended for Ubuntu & LinuxMint)
 Ubuntu:
 1. Open “Software & Updates”
