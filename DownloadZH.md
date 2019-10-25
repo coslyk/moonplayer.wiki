@@ -12,6 +12,13 @@
 
 （安装前，请先[检查Flatpak是否已安装](https://flatpak.org/setup/)）
 
+### 使用deb软件包安装（适用于Debian, Deepin及其他基于Debian的系统）
+下载：https://github.com/coslyk/moonplayer/releases
+
+请注意选择合适的版本，例如“stretch”适用于Debian 9或Deepin 15，“buster”适用于Debian 10。
+
+
+
 ### 使用PPA安装（适用于Ubuntu和LinuxMint）
 Ubuntu:
 1. 打开“软件和更新”
