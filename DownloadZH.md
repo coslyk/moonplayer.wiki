@@ -5,6 +5,12 @@
 
 解压后，将MoonPlayer.app拖到“应用程序”文件夹即可。
 
+# Windows
+下载: https://github.com/coslyk/moonplayer/releases
+
+注意：Windows版本尚不成熟，请自行评估风险。
+
+#
 # Linux
 ### 使用Flatpak安装（建议，适用于所有Linux发行版）
 
@@ -12,25 +18,52 @@
 
 （安装前，请先[检查Flatpak是否已安装](https://flatpak.org/setup/)）
 
-### 使用deb软件包安装（适用于Debian, Deepin及其他基于Debian的系统）
-下载：https://github.com/coslyk/moonplayer/releases
 
-请注意选择合适的版本，例如“stretch”适用于Debian 9或Deepin 15，“buster”适用于Debian 10。
+### AppImage
+下载： https://github.com/coslyk/moonplayer/releases
 
+[如何运行AppImage](https://docs.appimage.org/introduction/quickstart.html#how-to-run-an-appimage)
 
+注意：AppImage版本不支持硬件解码，如果您需要硬件解码，请考虑其他安装方式。
 
-### 使用PPA安装（适用于Ubuntu和LinuxMint）
-Ubuntu:
-1. 打开“软件和更新”
-1. 转到“其他软件”并选择“添加”
-1. 输入 `ppa:cos-lyk/moonsoft` 回车
-1. 现在你可以在软件中心搜索“moonplayer”并安装了
+### pacman (推荐ArchLinux & Manjaro用户使用)
+ArchLinux和其他基于Arch的发行版（如Manjaro）可使用 [ArchLinux CN源](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror/)。添加后可使用下列命令安装：
 
-LinuxMint:
-1. 打开“软件源”
-1. 转到“PPA”并选择“添加”
-1. 输入 `ppa:cos-lyk/moonsoft` 回车
-1. 现在你可以在软件管理器搜索“moonplayer”并安装了
+`pacman -S moonplayer`
 
-### 使用其他方式安装
-如果你想使用其他方式安装MoonPlayer, 例如AUR, 或自行编译，请[点这里](https://github.com/coslyk/moonplayer/wiki/Other-Packages).
+### 自行编译（适合高级用户&打包者）
+编译MoonPlayer时需要下列软件包：（软件包名称可能因发行版而不同）
+```
+    - build-essential
+    - cmake
+    - desktop-file-utils
+    - qtbase5-dev
+    - qtbase5-private-dev
+    - qtdeclarative5-dev
+    - qttools5-dev
+    - libqt5x11extras5-dev
+    - libmpv-dev
+```
+运行MoonPlayer时需要下列软件包：
+```
+    - ffmpeg
+    - libmpv1
+    - libqt5widgets5
+    - libqt5network5
+    - libqt5x11extras5
+    - qml-module-qtquick2
+    - qml-module-qtquick-controls2
+    - qml-module-qtquick-dialogs
+    - qml-module-qtquick-layouts
+    - qml-module-qtquick-window2
+    - qml-module-qt-labs-folderlistmodel
+    - qml-module-qt-labs-settings
+    - wget / curl
+```
+
+下载源代码，执行：
+```
+cmake -DCMAKE_INSTALL_PREFIX=/usr .
+make
+sudo make install   # Or other commands for packaging
+```
