@@ -6,6 +6,11 @@ How to install:
 
 Open it and drag MoonPlayer.app to the "Application" folder.
 
+# Windows
+Download: https://github.com/coslyk/moonplayer/releases
+
+Note: The Windows version is experimental. Use at your own risk.
+
 # Linux
 ### Using Flatpak to install (Recommended, Suitable for all Linux distributions)
 
@@ -13,24 +18,51 @@ Open it and drag MoonPlayer.app to the "Application" folder.
 
 (Before installation please [setup Flatpak](https://flatpak.org/setup/) first)
 
-### Debian packages (Recommended for Debian, Deepin & Other Debian-based distributions)
-You can obtain .deb packages here: https://github.com/coslyk/moonplayer/releases
+### AppImage
+Download: https://github.com/coslyk/moonplayer/releases
 
-Note that you should choose the right version, e.g. "stretch" for Debian 9 or Deepin 15 and "buster" for Debian 10.
+[How to run AppImage](https://docs.appimage.org/introduction/quickstart.html#how-to-run-an-appimage)
 
+Note: The AppImage version does not support hardware decoding. If you need hardware decoding, please consider other ways.
 
-### Using PPA to install (Recommended for Ubuntu & LinuxMint)
-Ubuntu:
-1. Open “Software & Updates”
-1. Head over to "Other Software" tab and click on Add button.
-1. Type `ppa:cos-lyk/moonsoft` and press enter, refresh.
-1. Now you can search "moonplayer" in the Software Center and install it.
+### AUR (Recommended for ArchLinux & Manjaro)
+ArchLinux and other Arch-based systems like Manjaro can use [ArchLinux CN Repo](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror/). After adding this repo to your system you can use this command to install it:
 
-LinuxMint:
-1. Open “Software Sources”
-1. Head over to "PPA" tab and click on Add button.
-1. Type `ppa:cos-lyk/moonsoft` and press enter.
-1. Now you can search "moonplayer" in the Software Manager and install it.
+`pacman -S moonplayer`
 
-### Other ways
-If you like to install MoonPlayer in other ways AUR or compile it yourself, please [see here](https://github.com/coslyk/moonplayer/wiki/Other-Packages).
+### Compile (For advanced users & package maintainers)
+Following packages are essential for compiling MoonPlayer: (The package name may differ among distributions, please google it yourself)
+```
+    - build-essential
+    - cmake
+    - desktop-file-utils
+    - qtbase5-dev
+    - qtbase5-private-dev
+    - qtdeclarative5-dev
+    - qttools5-dev
+    - libqt5x11extras5-dev
+    - libmpv-dev
+```
+Following pacakges are essential for running MoonPlayer:
+```
+    - ffmpeg
+    - libmpv1
+    - libqt5widgets5
+    - libqt5network5
+    - libqt5x11extras5
+    - qml-module-qtquick2
+    - qml-module-qtquick-controls2
+    - qml-module-qtquick-dialogs
+    - qml-module-qtquick-layouts
+    - qml-module-qtquick-window2
+    - qml-module-qt-labs-folderlistmodel
+    - qml-module-qt-labs-settings
+    - wget / curl
+```
+
+Download the source code, then run:
+```
+cmake -DCMAKE_INSTALL_PREFIX=/usr .
+make
+sudo make install   # Or other commands for packaging
+```
