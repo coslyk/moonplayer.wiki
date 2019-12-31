@@ -25,7 +25,7 @@ Download: https://github.com/coslyk/moonplayer/releases
 
 Note: The AppImage version does not support hardware decoding. If you need hardware decoding, please consider other ways.
 
-### AUR (Recommended for ArchLinux & Manjaro)
+### pacman (Recommended for ArchLinux & Manjaro)
 ArchLinux and other Arch-based systems like Manjaro can use [ArchLinux CN Repo](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror/). After adding this repo to your system you can use this command to install it:
 
 `pacman -S moonplayer`
