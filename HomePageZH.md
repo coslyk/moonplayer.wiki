@@ -7,10 +7,8 @@ MoonPlayer 是一个有趣的播放器，让您轻松享受观看视频的乐趣
 最后更新：2019.10.23
 
  * [浏览器扩展](https://github.com/coslyk/moonplayer/wiki/BrowserExtensionZH)
-
-插件：[MoonPlayer插件页](https://github.com/coslyk/moonplayer-plugins)
+ * [插件](https://github.com/coslyk/moonplayer-plugins)
 （MoonPlayer右键菜单中选择“更新插件”，即可自动下载安装插件）
-[插件编写指南](https://github.com/coslyk/moonplayer-plugins/wiki/PluginsTutorialZH)
 
 ***
 [如何贡献](https://github.com/coslyk/moonplayer/wiki/Contribute)
