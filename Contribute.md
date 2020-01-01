@@ -1,3 +1,5 @@
+[中文页面](ContributeZH)
+
 ### Donate
 MoonPlayer is free, and will be free forever. But if you are willing, you can make a donation!
 
