@@ -11,4 +11,4 @@ PayPal: [Click me](https://www.paypal.me/YikunLiu)
 ### 如果您是程序员
 您可以为MoonPlayer编写插件，让它变得更加强大！
 
-点击进入：[插件主页](https://github.com/coslyk/moonplayer-plugins/wiki/PluginsTutorialZH)
+点击进入：[插件主页](https://github.com/coslyk/moonplayer-plugins)
