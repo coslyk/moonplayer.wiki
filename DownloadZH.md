@@ -32,8 +32,26 @@ ArchLinux和其他基于Arch的发行版（如Manjaro）可使用 [ArchLinux CN�
 `pacman -S moonplayer`
 
 ### 自行编译（适合高级用户&打包者）
-编译MoonPlayer时需要下列软件包：（软件包名称可能因发行版而不同）
+编译MoonPlayer时需要下列软件包：
+
+ArchLinux:
 ```
+    - cmake
+    - ffmpeg
+    - mpv
+    - python
+    - qt5-base
+    - qt5-declarative
+    - qt5-quickcontrols
+    - qt5-quickcontrols2
+    - qt5-tools
+    - qt5-x11extras
+    - wget / curl
+```
+
+Debian:
+```
+编译时依赖：
     - build-essential
     - cmake
     - desktop-file-utils
@@ -43,9 +61,7 @@ ArchLinux和其他基于Arch的发行版（如Manjaro）可使用 [ArchLinux CN�
     - qttools5-dev
     - libqt5x11extras5-dev
     - libmpv-dev
-```
-运行MoonPlayer时需要下列软件包：
-```
+运行时依赖：
     - ffmpeg
     - libmpv1
     - libqt5widgets5
