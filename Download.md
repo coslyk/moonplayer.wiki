@@ -31,20 +31,35 @@ ArchLinux and other Arch-based systems like Manjaro can use [ArchLinux CN Repo](
 `pacman -S moonplayer`
 
 ### Compile (For advanced users & package maintainers)
-Following packages are essential for compiling MoonPlayer: (The package name may differ among distributions, please google it yourself)
+Following packages are essential for compiling MoonPlayer.
+
+On ArchLinux:
 ```
+    - cmake
+    - ffmpeg
+    - mpv
+    - python
+    - qt5-base
+    - qt5-declarative
+    - qt5-quickcontrols
+    - qt5-quickcontrols2
+    - qt5-tools
+    - qt5-x11extras
+    - wget / curl
+```
+
+On Debian:
+```
+For building:
     - build-essential
     - cmake
-    - desktop-file-utils
     - qtbase5-dev
     - qtbase5-private-dev
     - qtdeclarative5-dev
     - qttools5-dev
     - libqt5x11extras5-dev
     - libmpv-dev
-```
-Following pacakges are essential for running MoonPlayer:
-```
+For running:
     - ffmpeg
     - libmpv1
     - libqt5widgets5
@@ -59,6 +74,8 @@ Following pacakges are essential for running MoonPlayer:
     - qml-module-qt-labs-settings
     - wget / curl
 ```
+
+Other Linux: Please diy.
 
 Download the source code, then run:
 ```
