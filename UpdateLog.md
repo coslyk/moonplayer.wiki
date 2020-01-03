@@ -1,4 +1,4 @@
-[中文主页](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
+[中文页面](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
 ### version 3.0 (2020.01.03)
  1. Program rewritten in QML
