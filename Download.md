@@ -1,13 +1,13 @@
 [中文页面](https://github.com/coslyk/moonplayer/wiki/DownloadZH)
 # macOS
-Download: https://github.com/coslyk/moonplayer/releases
+Download: https://github.com/coslyk/moonplayer/releases/latest
 
 How to install:
 
 Open it and drag MoonPlayer.app to the "Application" folder.
 
 # Windows
-Download: https://github.com/coslyk/moonplayer/releases
+Download: https://github.com/coslyk/moonplayer/releases/latest
 
 Note: The Windows version is experimental. Use at your own risk.
 
@@ -19,7 +19,7 @@ Note: The Windows version is experimental. Use at your own risk.
 (Before installation please [setup Flatpak](https://flatpak.org/setup/) first)
 
 ### AppImage
-Download: https://github.com/coslyk/moonplayer/releases
+Download: https://github.com/coslyk/moonplayer/releases/latest
 
 [How to run AppImage](https://docs.appimage.org/introduction/quickstart.html#how-to-run-an-appimage)
 
