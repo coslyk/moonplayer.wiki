@@ -1,12 +1,12 @@
 # macOS
-下载：https://github.com/coslyk/moonplayer/releases
+下载：https://github.com/coslyk/moonplayer/releases/latest
 
 安装方法：
 
 解压后，将MoonPlayer.app拖到“应用程序”文件夹即可。
 
 # Windows
-下载: https://github.com/coslyk/moonplayer/releases
+下载: https://github.com/coslyk/moonplayer/releases/latest
 
 注意：Windows版本尚不成熟，请自行评估风险。
 
@@ -20,7 +20,7 @@
 
 
 ### AppImage
-下载： https://github.com/coslyk/moonplayer/releases
+下载： https://github.com/coslyk/moonplayer/releases/latest
 
 [如何运行AppImage](https://docs.appimage.org/introduction/quickstart.html#how-to-run-an-appimage)
 
