@@ -65,6 +65,7 @@ For running:
     - libqt5widgets5
     - libqt5network5
     - libqt5x11extras5
+    - python
     - qml-module-qtquick2
     - qml-module-qtquick-controls2
     - qml-module-qtquick-dialogs
