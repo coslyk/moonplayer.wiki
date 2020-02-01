@@ -25,6 +25,11 @@ Download: https://github.com/coslyk/moonplayer/releases/latest
 
 Note: The AppImage version does not support hardware decoding. If you need hardware decoding, please consider other ways.
 
+### apt (Recommended for Debian)
+Debian users can use [DebianOpt Repo](https://github.com/coslyk/debianopt-repo). After adding this repo to your system you can use this command to install it:
+
+`sudo apt install moonplayer`
+
 ### pacman (Recommended for ArchLinux & Manjaro)
 ArchLinux and other Arch-based systems like Manjaro can use [ArchLinux CN Repo](https://www.archlinuxcn.org/archlinux-cn-repo-and-mirror/). After adding this repo to your system you can use this command to install it:
 
