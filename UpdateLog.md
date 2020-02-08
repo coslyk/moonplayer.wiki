@@ -1,5 +1,13 @@
 [中文页面](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
+### version 3.1 (2020.02.08)
+ 1. Add video options and subtitle & audio track selections
+ 1. UI: Use material design
+ 1. UI: Add dark and light theme
+ 1. UI: Use modern dialog to select episodes and video profiles
+ 1. UI: Able to use system's window frame
+ 1. Downloader: Fix no danmaku when opening files from downloader
+
 ### version 3.0 (2020.01.03)
  1. Program rewritten in QML
  1. Re-designed UI
