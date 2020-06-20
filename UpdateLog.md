@@ -1,5 +1,12 @@
 [中文页面](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
+### version 3.2 (2020.06.20)
+ 1. Add Classic UI mode
+ 1. Fix false video resolution when using a custom video aspect
+ 1. Fix taskbar icon on Linux ([#88](https://github.com/coslyk/moonplayer/pull/88))
+ 1. Update MPV's opengl-cb to render-api
+ 1. AppImage: Fix ffmpeg not bundled
+
 ### version 3.1 (2020.02.08)
  1. Add video options and subtitle & audio track selections
  1. UI: Use material design
