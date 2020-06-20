@@ -1,5 +1,12 @@
 # 更新日志
 
+### version 3.2 (2020.06.20)
+ 1. 添加经典界面
+ 1. 修复使用自定义视频宽高比时，无法获取正确视频分辨率的问题
+ 1. 修复 Linux 下任务栏图标无法正常显示 ([#88](https://github.com/coslyk/moonplayer/pull/88))
+ 1. 更新 MPV 的 opengl-cb 为 render-api
+ 1. AppImage: 修复ffmpeg未包含的问题
+
 ### version 3.1 (2020.02.08)
  1. 添加视频选项和字幕、音轨选择
  1. UI: 使用 Material Design
