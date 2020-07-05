@@ -1,5 +1,11 @@
 [中文页面](https://github.com/coslyk/moonplayer/wiki/UpdateLogZH)
 
+### version 3.3 (2020.07.05)
+ 1. Add new plugin APIs to show dialogs and store configurations
+ 1. Support multilingual plugin name and description
+ 1. Fix wrong danmaku color
+ 1. Fix sometimes cannot open videos from system's file manager
+
 ### version 3.2 (2020.06.20)
  1. Add Classic UI mode
  1. Fix false video resolution when using a custom video aspect
