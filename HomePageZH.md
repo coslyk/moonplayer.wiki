@@ -2,9 +2,9 @@
 MoonPlayer 是一个有趣的播放器，让您轻松享受观看视频的乐趣。配合浏览器扩展，可以轻松在线观看或下载来自Youtube、B站、优酷等诸多网站的视频。
 
 ***
-最新版（v3.2）[下载](https://github.com/coslyk/moonplayer/releases/latest)
+最新版（v3.3）[下载](https://github.com/coslyk/moonplayer/releases/latest)
 
-最后更新：2019.06.20
+最后更新：2020.07.05
 
  * [浏览器扩展](https://github.com/coslyk/moonplayer/wiki/BrowserExtensionZH)
  * [插件](https://github.com/coslyk/moonplayer-plugins)
